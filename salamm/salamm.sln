@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Generics", "salamm\Generics.csproj", "{2BFC68AA-6F60-4EFE-A428-5D1F67B011C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domainlayer", "Domainlayer\Domainlayer.csproj", "{EE224807-CB0E-4AD0-B2D9-57320874A866}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServiceLayer", "ServiceLayer\ServiceLayer.csproj", "{6D7ACD8A-FB44-455B-9385-EFA991A78C3B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2BFC68AA-6F60-4EFE-A428-5D1F67B011C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BFC68AA-6F60-4EFE-A428-5D1F67B011C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BFC68AA-6F60-4EFE-A428-5D1F67B011C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BFC68AA-6F60-4EFE-A428-5D1F67B011C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE224807-CB0E-4AD0-B2D9-57320874A866}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE224807-CB0E-4AD0-B2D9-57320874A866}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE224807-CB0E-4AD0-B2D9-57320874A866}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE224807-CB0E-4AD0-B2D9-57320874A866}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D7ACD8A-FB44-455B-9385-EFA991A78C3B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D7ACD8A-FB44-455B-9385-EFA991A78C3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D7ACD8A-FB44-455B-9385-EFA991A78C3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D7ACD8A-FB44-455B-9385-EFA991A78C3B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9C35CB0D-176F-41AD-BE12-EB388BB152E2}
+	EndGlobalSection
+EndGlobal

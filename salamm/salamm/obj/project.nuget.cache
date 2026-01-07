@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "B9/JeBHPa1w=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\zaminrm\\Desktop\\test900\\salamm\\salamm\\Generics.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\zaminrm\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\zaminrm\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\zaminrm\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\zaminrm\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.22\\microsoft.netcore.app.host.win-x64.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}
